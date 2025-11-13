@@ -20,6 +20,10 @@ ENV/
 uploads/*
 !uploads/.gitkeep
 
+# Dataset images (too large for GitHub)
+DSIP Dataset/HAM10000_images_part_1/
+DSIP Dataset/HAM10000_images_part_2/
+
 # OS
 .DS_Store
 Thumbs.db
